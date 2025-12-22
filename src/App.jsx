@@ -1,16 +1,14 @@
 import React from "react";
-import ProductsCompo from "./Components/conditional rendering/Products";
-
-
-
+import FetchApi from "./Components/UseEffect/EffectHook";
 
 
 const App = () => {
+  
   return (
 <div>
-<ProductsCompo/>
+<FetchApi/>
+
   </div>
-  
   
   )
 }
